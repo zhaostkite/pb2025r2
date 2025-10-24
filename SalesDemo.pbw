@@ -2,8 +2,8 @@ Save Format v3.0(19990112)
 @begin Targets
  0 "Restful_PB\\appeon.salesdemo.pb\\salesdemo_restful.pbt";
  1 "Native_PB\\Appeon.SalesDemo\\salesdemo.pbt";
- 2 "salesdemo.pbt";
+ 2 "Native_PB\\Appeon.SalesDemo\\salesdemo.pbt";
 @end;
-DefaultTarget "salesdemo.pbt";
+DefaultTarget "Native_PB\\Appeon.SalesDemo\\salesdemo.pbt";
 DefaultExportEncode "UTF-8";
-DefaultRemoteTarget "salesdemo.pbt";
+DefaultRemoteTarget "Native_PB\\Appeon.SalesDemo\\salesdemo.pbt";
