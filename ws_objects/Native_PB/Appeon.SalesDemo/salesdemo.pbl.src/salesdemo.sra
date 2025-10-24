@@ -91,6 +91,8 @@ else
 	messagebox('Information','Connect database fail: '+ sqlca.sqlerrtext)
 end if
 
+
+//this is a test to make changes to remote git server
 end event
 
 event systemerror;Choose Case error.Number
